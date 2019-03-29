@@ -1,4 +1,7 @@
 ## Business Application
+
+**The Business Application is the simplest way to collect, visualise and analyse data in Measure Platform. An application addresses a specific functional domain or Tool and allow to automatically collect data from this source and provide a pre-configured dashboard which allow to consult this data.**
+
 **[SVNRepository](SVNRepository)** :Monitoring of an SVN repository including commits traking
 
 **[SonarQubeApplication](SonarQubeApplication)** :Monitoring of a SonarQube version 6.7 LTS including : Bug Vulnerabilities, Code Smells, Coverage and Duplications
@@ -10,6 +13,10 @@
 **[GitHubRepository](GitHubRepository)** :Monitoring of a GitHub repository including commits supervision and issue traking
 
 ## Metrics
+
+**A Metrics is a small connector allow to collect measurements. A Measure can be Direct (Collect of measurement in physical world), a Proxy (Ensure communication between a Measurement Tool and the Platform) or Derived Measure (Measure calculated by the aggregation of existing Measures).**
+
+
 ## Platform Testing
 **[RandomSum](RandomSum)** : Test Measure : Simple example of Collective Measure
 
