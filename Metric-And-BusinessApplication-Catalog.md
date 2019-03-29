@@ -11,204 +11,204 @@
 
 ## Metrics
 ## Platform Testing
-**[RandomSum](RandomSum)** :Test Measure : Simple example of Collective Measure
+**[RandomSum](RandomSum)** : Test Measure : Simple example of Collective Measure
 
-**[RandomBinary](RandomBinary)** :Test Measure : Simple example of Binary Measure
+**[RandomBinary](RandomBinary)** : Test Measure : Simple example of Binary Measure
 
-**[Random](Random)** :Test Measure : Simple example of Direct Measure
+**[Random](Random)** : Test Measure : Simple example of Direct Measure
 
 
 ## Mantis
-**[MantisIssueSeverity](MantisIssueSeverity)** :Calculate the actual number of opened issues (by severity
+**[MantisIssueSeverity](MantisIssueSeverity)** : Calculate the actual number of opened issues (by severity
 		of project from Mantis Bug Tracker tool.
 
-**[MantisIssueData](MantisIssueData)** :Return all available data rested to issues frome a
+**[MantisIssueData](MantisIssueData)** : Return all available data rested to issues frome a
 		specified date of a Mantis Bug Tracker
 
-**[MantisIssueCount](MantisIssueCount)** :Calculate the actual number of issues (by status) of
+**[MantisIssueCount](MantisIssueCount)** : Calculate the actual number of issues (by status) of
 		project from Mantis Bug Tracker tool.
 	
 
 ## SVN
-**[SVNRepositoryStatus](SVNRepositoryStatus)** :Retrieve general informations related to an SVN Repository (Size,Number of files,revision informations,..).
+**[SVNRepositoryStatus](SVNRepositoryStatus)** : Retrieve general informations related to an SVN Repository (Size,Number of files,revision informations,..).
 
-**[DailySVNCommitCount](DailySVNCommitCount)** :Retrive daily number of  commit form an SVN repository.
+**[DailySVNCommitCount](DailySVNCommitCount)** : Retrive daily number of  commit form an SVN repository.
 
-**[SVNCommitTracker](SVNCommitTracker)** :Retrive commit informations ( Author, Message and Date)  form an SVN repository. All commit from the last exection date of the measure are returned.
+**[SVNCommitTracker](SVNCommitTracker)** : Retrive commit informations ( Author, Message and Date)  form an SVN repository. All commit from the last exection date of the measure are returned.
 
 ## SonarQube V6.7
-**[SonarQubeNewUncoveredLines-V6](SonarQubeNewUncoveredLines-V6)** :Generic SonarQube 6 Uncovered Lines on New Code. Provide the number of new / updated lines of source code which are not covered by unit tests. 
+**[SonarQubeNewUncoveredLines-V6](SonarQubeNewUncoveredLines-V6)** : Generic SonarQube 6 Uncovered Lines on New Code. Provide the number of new / updated lines of source code which are not covered by unit tests. 
 
-**[SonarQubeInfoViolations-V6](SonarQubeInfoViolations-V6)** :Generic SonarQube 6 Info Violations. Provide the Number of issues with severity info, severity being blocker, critical, major, minor or info. 
+**[SonarQubeInfoViolations-V6](SonarQubeInfoViolations-V6)** : Generic SonarQube 6 Info Violations. Provide the Number of issues with severity info, severity being blocker, critical, major, minor or info. 
 
-**[SonarQubeNewSqaleDebtRatio-V6](SonarQubeNewSqaleDebtRatio-V6)** :Generic SonarQube 6 New Sqale Debt Ratio. Provide the ratio between the cost to develop the code changed in the leak period and the cost of the issues linked to it. 
+**[SonarQubeNewSqaleDebtRatio-V6](SonarQubeNewSqaleDebtRatio-V6)** : Generic SonarQube 6 New Sqale Debt Ratio. Provide the ratio between the cost to develop the code changed in the leak period and the cost of the issues linked to it. 
 
-**[SonarQubeTestErrors-V6](SonarQubeTestErrors-V6)** :Generic SonarQube 6 Unit Test Errors. Provide the number of unit tests that have failed. 
+**[SonarQubeTestErrors-V6](SonarQubeTestErrors-V6)** : Generic SonarQube 6 Unit Test Errors. Provide the number of unit tests that have failed. 
 
-**[SonarQubeMinorViolations-V6](SonarQubeMinorViolations-V6)** :Generic SonarQube 6 Minor Violations. Provide the Number of issues with severity minor, severity being blocker, critical, major, minor or info. 
+**[SonarQubeMinorViolations-V6](SonarQubeMinorViolations-V6)** : Generic SonarQube 6 Minor Violations. Provide the Number of issues with severity minor, severity being blocker, critical, major, minor or info. 
 
-**[SonarQubeTestSuccessDensity-V6](SonarQubeTestSuccessDensity-V6)** :Generic SonarQube 6 Unit Test Success Density (%). Test success density = (Unit tests - (Unit test errors + Unit test failures)) / Unit tests * 100. 
+**[SonarQubeTestSuccessDensity-V6](SonarQubeTestSuccessDensity-V6)** : Generic SonarQube 6 Unit Test Success Density (%). Test success density = (Unit tests - (Unit test errors + Unit test failures)) / Unit tests * 100. 
 
-**[SonarQubeOpenIssues-V6](SonarQubeOpenIssues-V6)** :Generic SonarQube 6 Open Issues. Provide the number of issues whose status is Open. 
+**[SonarQubeOpenIssues-V6](SonarQubeOpenIssues-V6)** : Generic SonarQube 6 Open Issues. Provide the number of issues whose status is Open. 
 
-**[SonarQubeBranchCoverageHitsData-V6](SonarQubeBranchCoverageHitsData-V6)** :Generic SonarQube 6 Condition Coverage Hits. Provide the list of covered conditions. 
+**[SonarQubeBranchCoverageHitsData-V6](SonarQubeBranchCoverageHitsData-V6)** : Generic SonarQube 6 Condition Coverage Hits. Provide the list of covered conditions. 
 
-**[SonarQubeNewSecurityRemediationEffort-V6](SonarQubeNewSecurityRemediationEffort-V6)** :Generic SonarQube 6 Cognitive Complexity. Provide the Effort to fix all vulnerability issues on the code changed in the leak period. 
+**[SonarQubeNewSecurityRemediationEffort-V6](SonarQubeNewSecurityRemediationEffort-V6)** : Generic SonarQube 6 Cognitive Complexity. Provide the Effort to fix all vulnerability issues on the code changed in the leak period. 
 
-**[SonarQubeConfirmedIssues-V6](SonarQubeConfirmedIssues-V6)** :Generic SonarQube 6 Confirmed Issues. Provide the number of issues whose status is Confirmed. 
+**[SonarQubeConfirmedIssues-V6](SonarQubeConfirmedIssues-V6)** : Generic SonarQube 6 Confirmed Issues. Provide the number of issues whose status is Confirmed. 
 
-**[SonarQubeUncoveredLines-V6](SonarQubeUncoveredLines-V6)** :Generic SonarQube 6 Uncovered Lines. Provide the number of lines of code which are not covered by unit tests. 
+**[SonarQubeUncoveredLines-V6](SonarQubeUncoveredLines-V6)** : Generic SonarQube 6 Uncovered Lines. Provide the number of lines of code which are not covered by unit tests. 
 
-**[SonarQubeSecurityRemediationEffort-V6](SonarQubeSecurityRemediationEffort-V6)** :Generic SonarQube 6 Security Remediation Effort. Provide the effort to fix all vulnerability issues. 
+**[SonarQubeSecurityRemediationEffort-V6](SonarQubeSecurityRemediationEffort-V6)** : Generic SonarQube 6 Security Remediation Effort. Provide the effort to fix all vulnerability issues. 
 
-**[SonarQubeLinesToCover-V6](SonarQubeLinesToCover-V6)** :Generic SonarQube 6 Lines to Cover. Provide the number of lines of code which could be covered by unit tests (for example, blank lines or full comments lines are not considered as lines to cover). 
+**[SonarQubeLinesToCover-V6](SonarQubeLinesToCover-V6)** : Generic SonarQube 6 Lines to Cover. Provide the number of lines of code which could be covered by unit tests (for example, blank lines or full comments lines are not considered as lines to cover). 
 
-**[SonarQubeCommentLines-V6](SonarQubeCommentLines-V6)** :Generic SonarQube 6 Comment Lines. Provide the number of lines containing either comment or commented-out code. 
+**[SonarQubeCommentLines-V6](SonarQubeCommentLines-V6)** : Generic SonarQube 6 Comment Lines. Provide the number of lines containing either comment or commented-out code. 
 
-**[SonarQubeFalsePositiveIssues-V6](SonarQubeFalsePositiveIssues-V6)** :Generic SonarQube 6 False Positive Issues. Provide the number of false positive issues. 
+**[SonarQubeFalsePositiveIssues-V6](SonarQubeFalsePositiveIssues-V6)** : Generic SonarQube 6 False Positive Issues. Provide the number of false positive issues. 
 
-**[SonarQubeComplexity-V6](SonarQubeComplexity-V6)** :Generic SonarQube 6 Complexity. It is the complexity calculated based on the number of paths through the code. 
+**[SonarQubeComplexity-V6](SonarQubeComplexity-V6)** : Generic SonarQube 6 Complexity. It is the complexity calculated based on the number of paths through the code. 
 
-**[SonarQubeNewUncoveredConditions-V6](SonarQubeNewUncoveredConditions-V6)** :Generic SonarQube 6 Uncovered Conditions on New Code. Provide the number of conditions which are not covered by unit tests on new / updated source code. 
+**[SonarQubeNewUncoveredConditions-V6](SonarQubeNewUncoveredConditions-V6)** : Generic SonarQube 6 Uncovered Conditions on New Code. Provide the number of conditions which are not covered by unit tests on new / updated source code. 
 
-**[SonarQubeCoverage-V6](SonarQubeCoverage-V6)** :Generic SonarQube 6 Coverage. It is a mix of line coverage and Condition coverage. Its goal is to provide an even more accurate answer to the following question: 'How much of the source code has been covered by the unit tests?'. 
+**[SonarQubeCoverage-V6](SonarQubeCoverage-V6)** : Generic SonarQube 6 Coverage. It is a mix of line coverage and Condition coverage. Its goal is to provide an even more accurate answer to the following question: 'How much of the source code has been covered by the unit tests?'. 
 
-**[SonarQubeNewBugs-V6](SonarQubeNewBugs-V6)** :Generic SonarQube 6 New Bugs. Provide the number of new bugs. 
+**[SonarQubeNewBugs-V6](SonarQubeNewBugs-V6)** : Generic SonarQube 6 New Bugs. Provide the number of new bugs. 
 
-**[SonarQubeDuplicatedBlocks-V6](SonarQubeDuplicatedBlocks-V6)** :Generic SonarQube 6 Duplicated Blocks. Provide the number of duplicated blocks of lines. 
+**[SonarQubeDuplicatedBlocks-V6](SonarQubeDuplicatedBlocks-V6)** : Generic SonarQube 6 Duplicated Blocks. Provide the number of duplicated blocks of lines. 
 
-**[SonarQubeFunctions-V6](SonarQubeFunctions-V6)** :Generic SonarQube 6 Methods. Provide the number of functions. Depending on the language, a function is either a function or a method or a paragraph. 
+**[SonarQubeFunctions-V6](SonarQubeFunctions-V6)** : Generic SonarQube 6 Methods. Provide the number of functions. Depending on the language, a function is either a function or a method or a paragraph. 
 
-**[SonarQubeNewMajorViolations-V6](SonarQubeNewMajorViolations-V6)** :Generic SonarQube 6 New Major Violations. Provide the Number of new issues with severity major, severity being blocker, critical, major, minor or info. 
+**[SonarQubeNewMajorViolations-V6](SonarQubeNewMajorViolations-V6)** : Generic SonarQube 6 New Major Violations. Provide the Number of new issues with severity major, severity being blocker, critical, major, minor or info. 
 
-**[SonarQubeMajorViolations-V6](SonarQubeMajorViolations-V6)** :Generic SonarQube 6 Major Violations. Provide the Number of issues with severity major, severity being blocker, critical, major, minor or info. 
+**[SonarQubeMajorViolations-V6](SonarQubeMajorViolations-V6)** : Generic SonarQube 6 Major Violations. Provide the Number of issues with severity major, severity being blocker, critical, major, minor or info. 
 
-**[SonarQubeClasses-V6](SonarQubeClasses-V6)** :Generic SonarQube 6 Classes. Provide the Number of classes (including nested classes, interfaces, enums and annotations). 
+**[SonarQubeClasses-V6](SonarQubeClasses-V6)** : Generic SonarQube 6 Classes. Provide the Number of classes (including nested classes, interfaces, enums and annotations). 
 
-**[SonarQubeDuplicatedLines-V6](SonarQubeDuplicatedLines-V6)** :Generic SonarQube 6 Duplicated Lines. Provide the number of lines involved in duplications. 
+**[SonarQubeDuplicatedLines-V6](SonarQubeDuplicatedLines-V6)** : Generic SonarQube 6 Duplicated Lines. Provide the number of lines involved in duplications. 
 
-**[SonarQubeSqaleDebtRatio-V6](SonarQubeSqaleDebtRatio-V6)** :Generic SonarQube 6 Sqale Debt Ratio. Provide the Ratio between the cost to develop the software and the cost to fix it. 
+**[SonarQubeSqaleDebtRatio-V6](SonarQubeSqaleDebtRatio-V6)** : Generic SonarQube 6 Sqale Debt Ratio. Provide the Ratio between the cost to develop the software and the cost to fix it. 
 
-**[SonarQubeNCLOC-V6](SonarQubeNCLOC-V6)** :Generic SonarQube 6 Lines of Code. Provide the number of physical lines that contain at least one character which is neither a whitespace nor a tabulation nor part of a comment. 
+**[SonarQubeNCLOC-V6](SonarQubeNCLOC-V6)** : Generic SonarQube 6 Lines of Code. Provide the number of physical lines that contain at least one character which is neither a whitespace nor a tabulation nor part of a comment. 
 
-**[SonarQubeDirectories-V6](SonarQubeDirectories-V6)** :Generic SonarQube 6 Directories. Provide the number of directories. 
+**[SonarQubeDirectories-V6](SonarQubeDirectories-V6)** : Generic SonarQube 6 Directories. Provide the number of directories. 
 
-**[SonarQubeCognitiveComplexity-V6](SonarQubeCognitiveComplexity-V6)** :Generic SonarQube 6 Cognitive Complexity. It means how hard it is to understand the code's control flow. 
+**[SonarQubeCognitiveComplexity-V6](SonarQubeCognitiveComplexity-V6)** : Generic SonarQube 6 Cognitive Complexity. It means how hard it is to understand the code's control flow. 
 
-**[SonarQubeCoveredConditionsByLine-V6](SonarQubeCoveredConditionsByLine-V6)** :Generic SonarQube 6 Covered Conditions By Line. Provide the number of covered conditions by line. 
+**[SonarQubeCoveredConditionsByLine-V6](SonarQubeCoveredConditionsByLine-V6)** : Generic SonarQube 6 Covered Conditions By Line. Provide the number of covered conditions by line. 
 
-**[SonarQubeTestExecutionTime-V6](SonarQubeTestExecutionTime-V6)** :Generic SonarQube 6 Unit Tests Duration. Provide the Time required to execute all the unit tests. 
+**[SonarQubeTestExecutionTime-V6](SonarQubeTestExecutionTime-V6)** : Generic SonarQube 6 Unit Tests Duration. Provide the Time required to execute all the unit tests. 
 
-**[SonarQubeReliabilityRating-V6](SonarQubeReliabilityRating-V6)** :Generic SonarQube 6 Reliability Rating. Provide the reliability rating based on the severity of bugs. 
+**[SonarQubeReliabilityRating-V6](SonarQubeReliabilityRating-V6)** : Generic SonarQube 6 Reliability Rating. Provide the reliability rating based on the severity of bugs. 
 
-**[SonarQubeVulnerabilities-V6](SonarQubeVulnerabilities-V6)** :Generic SonarQube 6 Vulnerabilities. Provide the number of vulnerabilities. 
+**[SonarQubeVulnerabilities-V6](SonarQubeVulnerabilities-V6)** : Generic SonarQube 6 Vulnerabilities. Provide the number of vulnerabilities. 
 
-**[SonarQubeNewReliabilityRemediationEffort-V6](SonarQubeNewReliabilityRemediationEffort-V6)** :Generic SonarQube 6 Reliability Remediation Effort on new code. Provide the effort to fix all bug issues on the code changed in the leak period. 
+**[SonarQubeNewReliabilityRemediationEffort-V6](SonarQubeNewReliabilityRemediationEffort-V6)** : Generic SonarQube 6 Reliability Remediation Effort on new code. Provide the effort to fix all bug issues on the code changed in the leak period. 
 
-**[SonarQubeCriticalViolations-V6](SonarQubeCriticalViolations-V6)** :Generic SonarQube 6 Critical Violations. Provide the Number of issues with severity critical, severity being blocker, critical, major, minor or info. 
+**[SonarQubeCriticalViolations-V6](SonarQubeCriticalViolations-V6)** : Generic SonarQube 6 Critical Violations. Provide the Number of issues with severity critical, severity being blocker, critical, major, minor or info. 
 
-**[SonarQubeNewViolations-V6](SonarQubeNewViolations-V6)** :Generic SonarQube 6 New Violations. Provide the Number of new issues. 
+**[SonarQubeNewViolations-V6](SonarQubeNewViolations-V6)** : Generic SonarQube 6 New Violations. Provide the Number of new issues. 
 
-**[SonarQubeFiles-V6](SonarQubeFiles-V6)** :Generic SonarQube 6 Files. Provide the number of files. 
+**[SonarQubeFiles-V6](SonarQubeFiles-V6)** : Generic SonarQube 6 Files. Provide the number of files. 
 
-**[SonarQubeNewBranchCoverage-V6](SonarQubeNewBranchCoverage-V6)** :Generic SonarQube 6 Condition Coverage on New Code. On each new / updated line of source code containing some boolean expressions, the condition coverage simply answers the following question: 'Has each boolean expression been evaluated both to true and false?'. 
+**[SonarQubeNewBranchCoverage-V6](SonarQubeNewBranchCoverage-V6)** : Generic SonarQube 6 Condition Coverage on New Code. On each new / updated line of source code containing some boolean expressions, the condition coverage simply answers the following question: 'Has each boolean expression been evaluated both to true and false?'. 
 
-**[SonarQubeBugs-V6](SonarQubeBugs-V6)** :Generic SonarQube 6 Bugs. Provide the number of bugs. 
+**[SonarQubeBugs-V6](SonarQubeBugs-V6)** : Generic SonarQube 6 Bugs. Provide the number of bugs. 
 
-**[SonarQubeCommentLinesDensity-V6](SonarQubeCommentLinesDensity-V6)** :Generic SonarQube 6 Comment Lines Density. It's calculated based on the formula: Density of comment lines = Comment lines / (Lines of code + Comment lines) * 100. 
+**[SonarQubeCommentLinesDensity-V6](SonarQubeCommentLinesDensity-V6)** : Generic SonarQube 6 Comment Lines Density. It's calculated based on the formula: Density of comment lines = Comment lines / (Lines of code + Comment lines) * 100. 
 
-**[SonarQubeSkippedTests-V6](SonarQubeSkippedTests-V6)** :Generic SonarQube 6 Skipped Unit Tests. Provide the number of skipped unit tests. 
+**[SonarQubeSkippedTests-V6](SonarQubeSkippedTests-V6)** : Generic SonarQube 6 Skipped Unit Tests. Provide the number of skipped unit tests. 
 
-**[SonarQubeAlertStatus-V6](SonarQubeAlertStatus-V6)** :Generic SonarQube 6 Alert Status. Provide the state of the Quality Gate associated to your Project. Possible values are : ERROR, WARN, OK. 
+**[SonarQubeAlertStatus-V6](SonarQubeAlertStatus-V6)** : Generic SonarQube 6 Alert Status. Provide the state of the Quality Gate associated to your Project. Possible values are : ERROR, WARN, OK. 
 
-**[SonarQubeSecurityRating-V6](SonarQubeSecurityRating-V6)** :Generic SonarQube 6 Security Rating. Provide the security rating based on the severity of vulnerability. 
+**[SonarQubeSecurityRating-V6](SonarQubeSecurityRating-V6)** : Generic SonarQube 6 Security Rating. Provide the security rating based on the severity of vulnerability. 
 
-**[SonarQubeUncoveredConditions-V6](SonarQubeUncoveredConditions-V6)** :Generic SonarQube 6 Uncovered Conditions. Provide the number of conditions which are not covered by unit tests. 
+**[SonarQubeUncoveredConditions-V6](SonarQubeUncoveredConditions-V6)** : Generic SonarQube 6 Uncovered Conditions. Provide the number of conditions which are not covered by unit tests. 
 
-**[SonarQubeViolations-V6](SonarQubeViolations-V6)** :Generic SonarQube 6 Violations. Provide the Number of issues. 
+**[SonarQubeViolations-V6](SonarQubeViolations-V6)** : Generic SonarQube 6 Violations. Provide the Number of issues. 
 
-**[SonarQubeNewCodeSmells-V6](SonarQubeNewCodeSmells-V6)** :Generic SonarQube 6 New Code Smells. Provide the number of new code smells. 
+**[SonarQubeNewCodeSmells-V6](SonarQubeNewCodeSmells-V6)** : Generic SonarQube 6 New Code Smells. Provide the number of new code smells. 
 
-**[SonarQubeCoverageLineHitsData-V6](SonarQubeCoverageLineHitsData-V6)** :Generic SonarQube 6 Line Coverage Hits. Provide the list of covered lines. 
+**[SonarQubeCoverageLineHitsData-V6](SonarQubeCoverageLineHitsData-V6)** : Generic SonarQube 6 Line Coverage Hits. Provide the list of covered lines. 
 
-**[SonarQubeNewLineCoverage-V6](SonarQubeNewLineCoverage-V6)** :Generic SonarQube 6 Line Coverage on New Code. On a given line of code, New Line Coverage simply answers the following question: 'Has this new / updated line of source code been executed during the execution of the unit tests?'. 
+**[SonarQubeNewLineCoverage-V6](SonarQubeNewLineCoverage-V6)** : Generic SonarQube 6 Line Coverage on New Code. On a given line of code, New Line Coverage simply answers the following question: 'Has this new / updated line of source code been executed during the execution of the unit tests?'. 
 
-**[SonarQubeDuplicatedLinesDensity-V6](SonarQubeDuplicatedLinesDensity-V6)** :Generic SonarQube 6 Duplicated Lines Density. It's calculated based on the Duplicated Lines divided on the number of Lines multiplied on 100. 
+**[SonarQubeDuplicatedLinesDensity-V6](SonarQubeDuplicatedLinesDensity-V6)** : Generic SonarQube 6 Duplicated Lines Density. It's calculated based on the Duplicated Lines divided on the number of Lines multiplied on 100. 
 
-**[SonarQubeNewCriticalViolations-V6](SonarQubeNewCriticalViolations-V6)** :Generic SonarQube 6 New Critical Violations. Provide the Number of new issues with severity critical, severity being blocker, critical, major, minor or info. 
+**[SonarQubeNewCriticalViolations-V6](SonarQubeNewCriticalViolations-V6)** : Generic SonarQube 6 New Critical Violations. Provide the Number of new issues with severity critical, severity being blocker, critical, major, minor or info. 
 
-**[SonarQubeReopenedIssues-V6](SonarQubeReopenedIssues-V6)** :Generic SonarQube 6 Reopened Issues. Provide the number of issues whose status is Reopened. 
+**[SonarQubeReopenedIssues-V6](SonarQubeReopenedIssues-V6)** : Generic SonarQube 6 Reopened Issues. Provide the number of issues whose status is Reopened. 
 
-**[SonarQubeTests-V6](SonarQubeTests-V6)** :Generic SonarQube 6 Unit Tests. Provide the number of unit tests. 
+**[SonarQubeTests-V6](SonarQubeTests-V6)** : Generic SonarQube 6 Unit Tests. Provide the number of unit tests. 
 
-**[SonarQubeMetricHistory-V6](SonarQubeMetricHistory-V6)** :Generic SonarQube 6 Historical Metric. Provide the list of selected SonarQube Metric  value since the from date. 
+**[SonarQubeMetricHistory-V6](SonarQubeMetricHistory-V6)** : Generic SonarQube 6 Historical Metric. Provide the list of selected SonarQube Metric  value since the from date. 
 
-**[SonarQubeBranchCoverage-V6](SonarQubeBranchCoverage-V6)** :Generic SonarQube 6 Condition Coverage. On each line of code containing some boolean expressions, the condition coverage simply answers the following question: 'Has each boolean expression been evaluated both to true and false?'. 
+**[SonarQubeBranchCoverage-V6](SonarQubeBranchCoverage-V6)** : Generic SonarQube 6 Condition Coverage. On each line of code containing some boolean expressions, the condition coverage simply answers the following question: 'Has each boolean expression been evaluated both to true and false?'. 
 
-**[SonarQubeNewInfoViolations-V6](SonarQubeNewInfoViolations-V6)** :Generic SonarQube 6 New Info Violations. Provide the Number of new issues with severity info, severity being blocker, critical, major, minor or info. 
+**[SonarQubeNewInfoViolations-V6](SonarQubeNewInfoViolations-V6)** : Generic SonarQube 6 New Info Violations. Provide the Number of new issues with severity info, severity being blocker, critical, major, minor or info. 
 
-**[SonarQubeReliabilityRemediationEffort-V6](SonarQubeReliabilityRemediationEffort-V6)** :Generic SonarQube 6 Reliability Remediation Effort	. Provide the effort to fix all bug issues. 
+**[SonarQubeReliabilityRemediationEffort-V6](SonarQubeReliabilityRemediationEffort-V6)** : Generic SonarQube 6 Reliability Remediation Effort	. Provide the effort to fix all bug issues. 
 
-**[SonarQubeNewCoverage-V6](SonarQubeNewCoverage-V6)** :Generic SonarQube 6 Coverage on New Code. It is a mix of line coverage and Condition coverage. Its goal is to provide an even more accurate answer to the following question: 'How much of the new / updated source code has been covered by the unit tests?'. 
+**[SonarQubeNewCoverage-V6](SonarQubeNewCoverage-V6)** : Generic SonarQube 6 Coverage on New Code. It is a mix of line coverage and Condition coverage. Its goal is to provide an even more accurate answer to the following question: 'How much of the new / updated source code has been covered by the unit tests?'. 
 
-**[SonarQubeNewMinorViolations-V6](SonarQubeNewMinorViolations-V6)** :Generic SonarQube 6 New Minor Violations. Provide the Number of new issues with severity minor, severity being blocker, critical, major, minor or info. 
+**[SonarQubeNewMinorViolations-V6](SonarQubeNewMinorViolations-V6)** : Generic SonarQube 6 New Minor Violations. Provide the Number of new issues with severity minor, severity being blocker, critical, major, minor or info. 
 
-**[SonarQubeCodeSmells-V6](SonarQubeCodeSmells-V6)** :Generic SonarQube 6 Code Smells. Provide the number of code smells. 
+**[SonarQubeCodeSmells-V6](SonarQubeCodeSmells-V6)** : Generic SonarQube 6 Code Smells. Provide the number of code smells. 
 
-**[SonarQubeNewVulnerabilities-V6](SonarQubeNewVulnerabilities-V6)** :Generic SonarQube 6 New Vulnerabilities. Provide the number of new vulnerabilities. 
+**[SonarQubeNewVulnerabilities-V6](SonarQubeNewVulnerabilities-V6)** : Generic SonarQube 6 New Vulnerabilities. Provide the number of new vulnerabilities. 
 
-**[SonarQubeSqaleIndex-V6](SonarQubeSqaleIndex-V6)** :Generic SonarQube 6 Sqale Index. Provide the effort to fix all maintainability issues. 
+**[SonarQubeSqaleIndex-V6](SonarQubeSqaleIndex-V6)** : Generic SonarQube 6 Sqale Index. Provide the effort to fix all maintainability issues. 
 
-**[SonarQubeStatements-V6](SonarQubeStatements-V6)** :Generic SonarQube 6 Statements. Provide the number of statements. 
+**[SonarQubeStatements-V6](SonarQubeStatements-V6)** : Generic SonarQube 6 Statements. Provide the number of statements. 
 
-**[SonarQubeDuplicatedFiles-V6](SonarQubeDuplicatedFiles-V6)** :Generic SonarQube 6 Duplicated Files. Provide the Number of files involved in duplications. 
+**[SonarQubeDuplicatedFiles-V6](SonarQubeDuplicatedFiles-V6)** : Generic SonarQube 6 Duplicated Files. Provide the Number of files involved in duplications. 
 
-**[SonarQubeBlockerViolations-V6](SonarQubeBlockerViolations-V6)** :Generic SonarQube 6 Blocker Violations. Provide the Number of issues with severity blocker, severity being blocker, critical, major, minor or info. 
+**[SonarQubeBlockerViolations-V6](SonarQubeBlockerViolations-V6)** : Generic SonarQube 6 Blocker Violations. Provide the Number of issues with severity blocker, severity being blocker, critical, major, minor or info. 
 
-**[SonarQubeSqaleRating-V6](SonarQubeSqaleRating-V6)** :Generic SonarQube 6 Sqale Rating. Rating given to your project related to the value of your Technical Debt Ratio. 
+**[SonarQubeSqaleRating-V6](SonarQubeSqaleRating-V6)** : Generic SonarQube 6 Sqale Rating. Rating given to your project related to the value of your Technical Debt Ratio. 
 
-**[SonarQubeNewTechnicalDebt-V6](SonarQubeNewTechnicalDebt-V6)** :Generic SonarQube 6 New Technical Debt. Provide the Technical Debt of new code. 
+**[SonarQubeNewTechnicalDebt-V6](SonarQubeNewTechnicalDebt-V6)** : Generic SonarQube 6 New Technical Debt. Provide the Technical Debt of new code. 
 
-**[SonarQubeNewLinesToCover-V6](SonarQubeNewLinesToCover-V6)** :Generic SonarQube 6 Lines To Cover on New Code. Provide the number of new / updated lines of source code which could be covered by unit tests (for example, blank lines or full comments lines are not considered as lines to cover). 
+**[SonarQubeNewLinesToCover-V6](SonarQubeNewLinesToCover-V6)** : Generic SonarQube 6 Lines To Cover on New Code. Provide the number of new / updated lines of source code which could be covered by unit tests (for example, blank lines or full comments lines are not considered as lines to cover). 
 
-**[SonarQubeProjects-V6](SonarQubeProjects-V6)** :Generic SonarQube 6 Projects. Provide the number of projects in a view. 
+**[SonarQubeProjects-V6](SonarQubeProjects-V6)** : Generic SonarQube 6 Projects. Provide the number of projects in a view. 
 
-**[SonarQubeLines-V6](SonarQubeLines-V6)** :Generic SonarQube 6 Lines. Provide the number of physical lines (number of carriage returns). 
+**[SonarQubeLines-V6](SonarQubeLines-V6)** : Generic SonarQube 6 Lines. Provide the number of physical lines (number of carriage returns). 
 
-**[SonarQubeNewBlockerViolations-V6](SonarQubeNewBlockerViolations-V6)** :Generic SonarQube 6 New Blocker Violations. Provide the Number of new issues with severity blocker, severity being blocker, critical, major, minor or info. 
+**[SonarQubeNewBlockerViolations-V6](SonarQubeNewBlockerViolations-V6)** : Generic SonarQube 6 New Blocker Violations. Provide the Number of new issues with severity blocker, severity being blocker, critical, major, minor or info. 
 
-**[SonarQubeLineCoverage-V6](SonarQubeLineCoverage-V6)** :Generic SonarQube 6 Line Coverage. On a given line of code, Line Coverage simply answers the following question: 'Has this line of code been executed during the execution of the unit tests?'. 
+**[SonarQubeLineCoverage-V6](SonarQubeLineCoverage-V6)** : Generic SonarQube 6 Line Coverage. On a given line of code, Line Coverage simply answers the following question: 'Has this line of code been executed during the execution of the unit tests?'. 
 
-**[SonarQubeTestFailures-V6](SonarQubeTestFailures-V6)** :Generic SonarQube 6 Unit Test Failures. Provide the number of unit tests that have failed with an unexpected exception. 
+**[SonarQubeTestFailures-V6](SonarQubeTestFailures-V6)** : Generic SonarQube 6 Unit Test Failures. Provide the number of unit tests that have failed with an unexpected exception. 
 
-**[SonarQubeConditionsByLine-V6](SonarQubeConditionsByLine-V6)** :Generic SonarQube 6 Conditions By Line. Provide the number of conditions by line. 
+**[SonarQubeConditionsByLine-V6](SonarQubeConditionsByLine-V6)** : Generic SonarQube 6 Conditions By Line. Provide the number of conditions by line. 
 
 ## GitHub
-**[GitHubOrganisation](GitHubOrganisation)** :General informations related to a GitHub Organisation
+**[GitHubOrganisation](GitHubOrganisation)** : General informations related to a GitHub Organisation
 
-**[GitHubCommit](GitHubCommit)** :Retrive Commits informations ( Author, Message,Date , number of ligne added, number of ligne deleted , number of ligne changed))  form an GitHub repository. All commit from the last exection date of the measure are returned.
+**[GitHubCommit](GitHubCommit)** : Retrive Commits informations ( Author, Message,Date , number of ligne added, number of ligne deleted , number of ligne changed))  form an GitHub repository. All commit from the last exection date of the measure are returned.
 
-**[GitHubIssueStat](GitHubIssueStat)** :Provide the number of Open / Closed / Total issues in GitHub Repository.
+**[GitHubIssueStat](GitHubIssueStat)** : Provide the number of Open / Closed / Total issues in GitHub Repository.
 
-**[GitHubIssue](GitHubIssue)** :Retrive informations related to issues if a GitHubRepository. All issues updated from the last exection date of the measure are returned.
+**[GitHubIssue](GitHubIssue)** : Retrive informations related to issues if a GitHubRepository. All issues updated from the last exection date of the measure are returned.
 
-**[DailyGithubCommitCount](DailyGithubCommitCount)** :daily number of  commit form an GitHub repository.
+**[DailyGithubCommitCount](DailyGithubCommitCount)** : daily number of  commit form an GitHub repository.
 
-**[GitHubRepository](GitHubRepository)** :Retrieve general informations related to a GiHub Repository
+**[GitHubRepository](GitHubRepository)** : Retrieve general informations related to a GiHub Repository
 
 ## OpenProject
-**[OpenProjectStatus](OpenProjectStatus)** :OpenProject: Provide information about selected Project general status
+**[OpenProjectStatus](OpenProjectStatus)** : OpenProject: Provide information about selected Project general status
 
-**[OpenProjectData](OpenProjectData)** :OpenProject: Provide information about Work Packages of
+**[OpenProjectData](OpenProjectData)** : OpenProject: Provide information about Work Packages of
 		selected Project
 
 ## Jenkins
-**[JenkinsData](JenkinsData)** :Jenkins: Provide information about builds of the selected Jenkins Job
+**[JenkinsData](JenkinsData)** : Jenkins: Provide information about builds of the selected Jenkins Job
 
 ## Emit
-**[EmitPowerMeasure](EmitPowerMeasure)** :Power in watt provided by EMIT powermeters.
+**[EmitPowerMeasure](EmitPowerMeasure)** : Power in watt provided by EMIT powermeters.
 
-**[EmitEnergyMeasure](EmitEnergyMeasure)** :Energy in joule (watt-per-second) computed from the EMIT power measures.
+**[EmitEnergyMeasure](EmitEnergyMeasure)** : Energy in joule (watt-per-second) computed from the EMIT power measures.
 
 ## Hawk
 **[NumberofServicesperitem](NumberofServicesperitem)** :SPI, the number of services ports per item, is the ratio between the number of Services interfaces and the number of component items (including the component implementations) in the java Modelio model, or more formally : SPI = NCS / (NCI + NIM). It provides, allong with the SPC metric (number of services per components), hints about the granularity of the modelled architecture.
@@ -408,9 +408,11 @@ This metric computes the cognitive weight of a class computing the weight of eac
 
 
 ## SonarQube V5.6
-**[SonarQubeMetric56](SonarQubeMetric56)** :SonarQube 5.6 : Provide measure of selected metric. 
+**[SonarQubeMetric56](SonarQubeMetric56)** : SonarQube 5.6 : Provide measure of selected metric. 
 
-**[SonarQubeAnalysis56](SonarQubeAnalysis56)** :SonarQube 5.6 : Provide measures of selected metrics. If
+**[SonarQubeAnalysis56](SonarQubeAnalysis56)** : SonarQube 5.6 : Provide measures of selected metrics. If
 		no metric is specified (Metrics field left blank), all metrics are
 		provided.
 	
+
+
